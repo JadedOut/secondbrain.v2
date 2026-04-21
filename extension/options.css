@@ -1,0 +1,279 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #1e1e2e;
+  color: #cdd6f4;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.6;
+  padding: 40px 20px;
+}
+
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #f9e2af;
+  margin-bottom: 4px;
+}
+
+.subtitle {
+  color: #a6adc8;
+  font-size: 14px;
+  margin-bottom: 32px;
+}
+
+.card {
+  background: #313244;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+.card h2 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #cdd6f4;
+  margin-bottom: 16px;
+}
+
+/* Connection status */
+.status-indicator {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.status-indicator .dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #a6adc8;
+}
+
+.status-indicator .dot.connected {
+  background: #a6e3a1;
+}
+
+.status-indicator .dot.disconnected {
+  background: #f38ba8;
+}
+
+.status-indicator .label {
+  font-size: 14px;
+  color: #bac2de;
+}
+
+/* Stats grid */
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.stat-value {
+  font-size: 20px;
+  font-weight: 700;
+  color: #f9e2af;
+}
+
+.stat-label {
+  font-size: 12px;
+  color: #a6adc8;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+#top-domains h3 {
+  font-size: 13px;
+  font-weight: 600;
+  color: #a6adc8;
+  margin-bottom: 8px;
+}
+
+.domain-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+  font-size: 13px;
+  border-bottom: 1px solid #45475a;
+}
+
+.domain-row:last-child {
+  border-bottom: none;
+}
+
+.domain-row .count {
+  color: #a6adc8;
+  font-size: 12px;
+}
+
+/* TTL slider */
+label[for="ttl-slider"] {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 12px;
+  color: #bac2de;
+}
+
+label[for="ttl-slider"] strong {
+  color: #f9e2af;
+}
+
+input[type="range"] {
+  width: 100%;
+  height: 6px;
+  border-radius: 3px;
+  background: #45475a;
+  outline: none;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #f9e2af;
+  cursor: pointer;
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #f9e2af;
+  cursor: pointer;
+  border: none;
+}
+
+/* Blocklist */
+.hint {
+  font-size: 13px;
+  color: #a6adc8;
+  margin-bottom: 12px;
+}
+
+#blocklist-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #45475a;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 13px;
+  color: #cdd6f4;
+}
+
+.tag .remove-btn {
+  background: none;
+  border: none;
+  color: #f38ba8;
+  cursor: pointer;
+  font-size: 16px;
+  line-height: 1;
+  padding: 0;
+}
+
+.tag .remove-btn:hover {
+  color: #eba0ac;
+}
+
+.add-domain {
+  display: flex;
+  gap: 8px;
+}
+
+.add-domain input {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #45475a;
+  background: #1e1e2e;
+  color: #cdd6f4;
+  font-size: 14px;
+  outline: none;
+}
+
+.add-domain input:focus {
+  border-color: #f9e2af;
+}
+
+.add-domain input::placeholder {
+  color: #6c7086;
+}
+
+.add-domain button {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  background: #f9e2af;
+  color: #1e1e2e;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.add-domain button:hover {
+  background: #f5c211;
+}
+
+/* API Keys section */
+.api-key-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.api-key-row label {
+  font-size: 14px;
+  color: #bac2de;
+}
+
+.key-status {
+  font-size: 12px;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.key-status.saved {
+  background: #1e3a2f;
+  color: #a6e3a1;
+}
+
+.key-status.not-set {
+  background: #3a1e2f;
+  color: #f38ba8;
+}
+
+.save-feedback {
+  font-size: 12px;
+  margin-top: 8px;
+  min-height: 16px;
+  color: #a6e3a1;
+}

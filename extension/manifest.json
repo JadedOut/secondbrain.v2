@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "Second Brain",
+  "version": "0.1.0",
+  "description": "Capture your browsing history for AI-powered search",
+  "permissions": [
+    "activeTab",
+    "nativeMessaging",
+    "webNavigation",
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["readability.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "commands": {
+    "capture-now": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+S"
+      },
+      "description": "Capture current page immediately"
+    },
+    "toggle-overlay": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+K"
+      },
+      "description": "Toggle search overlay"
+    }
+  },
+  "icons": {},
+  "action": {
+    "default_title": "Second Brain"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  }
+}

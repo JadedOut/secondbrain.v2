@@ -1,0 +1,13 @@
+node_modules/
+dist/
+captures/
+*.db
+*.db-wal
+*.db-shm
+
+# Generated local files
+logs/
+native-host.log
+com.secondbrain.host.json
+secondbrain-host.bat
+specs/
